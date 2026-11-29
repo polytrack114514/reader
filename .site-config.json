@@ -2,18 +2,18 @@
   "sites": {
     "storage": {
       "name": "云盘1",
-      "announcement": "一般用来上传课件的【这个仓库只能装1GB】，上传大文件去云盘2",
+      "announcement": "",
       "closed": false
     },
     "cloud2": {
       "name": "云盘2",
-      "announcement": "现在【只能装8GB】，后续会扩展",
+      "announcement": "",
       "closed": false
     },
     "img": {
       "name": "图床",
       "announcement": "",
-      "closed": false
+      "closed": true
     },
     "reader": {
       "name": "阅读器",
@@ -21,5 +21,5 @@
       "closed": false
     }
   },
-  "updated": "2026-11-22T12:33:02.298Z"
+  "updated": "2026-11-29T01:40:43.608Z"
 }
