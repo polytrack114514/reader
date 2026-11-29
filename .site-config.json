@@ -13,7 +13,7 @@
     "img": {
       "name": "图床",
       "announcement": "",
-      "closed": true
+      "closed": false
     },
     "reader": {
       "name": "阅读器",
@@ -21,5 +21,5 @@
       "closed": false
     }
   },
-  "updated": "2026-11-29T01:40:43.608Z"
+  "updated": "2026-11-29T01:41:15.598Z"
 }
